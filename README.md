@@ -2,7 +2,9 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KanavTyagi/resistance-temperature-prediction/blob/main/resistance_temperature_prediction.ipynb)
 
-A machine learning project that predicts the **electrical resistance** of a component from its **temperature**, using a Random Forest regressor trained on 2,000 sensor readings.
+A machine learning project that predicts the **protective-earth resistance** of EKG medical devices from **temperature**, using a Random Forest regressor. I built it during my internship at **CSIR National Physical Laboratory (India)**, as part of electrical safety testing to **IEC 60601**.
+
+This notebook covers the Random Forest regression stage on a 2,000-reading subset of the test data.
 
 ## Overview
 
